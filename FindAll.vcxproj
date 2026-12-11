@@ -25,7 +25,7 @@
     <VCProjectVersion>18.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
     <ProjectGuid>{9cb233d7-5d44-4a32-8640-ce840debac82}</ProjectGuid>
-    <RootNamespace>Project33</RootNamespace>
+    <RootNamespace>FindAll</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
